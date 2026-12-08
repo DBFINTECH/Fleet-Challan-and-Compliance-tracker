@@ -1,0 +1,6 @@
+{
+  "name": "FleetChallan — RTO & Traffic Challan Tracker",
+  "description": "Automated fleet RTO compliance and traffic e-Challan checker with multi-portal sync and payment management for commercial vehicles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

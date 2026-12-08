@@ -1,0 +1,356 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #0f172a;
+    background-color: #f8fafc;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ============================================================================
+   DARK DISPLAY THEME (Obsidian Slate & Luminous Cobalt)
+   ============================================================================ */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  background-color: #090e1a;
+  color: #f1f5f9;
+}
+
+html[data-theme="dark"] body {
+  background-color: #090e1a !important;
+  color: #f1f5f9 !important;
+}
+
+html[data-theme="dark"] .bg-slate-50,
+html[data-theme="dark"] .bg-slate-50\/90,
+html[data-theme="dark"] .bg-slate-50\/80 {
+  background-color: #0b1120 !important;
+}
+
+html[data-theme="dark"] .bg-white {
+  background-color: #111827 !important;
+}
+
+html[data-theme="dark"] .bg-slate-100 {
+  background-color: #1e293b !important;
+}
+
+html[data-theme="dark"] .bg-blue-50,
+html[data-theme="dark"] .bg-blue-50\/40 {
+  background-color: rgba(30, 58, 138, 0.28) !important;
+}
+
+html[data-theme="dark"] .bg-emerald-50 {
+  background-color: rgba(6, 95, 70, 0.26) !important;
+}
+
+html[data-theme="dark"] .bg-amber-50 {
+  background-color: rgba(146, 64, 14, 0.28) !important;
+}
+
+html[data-theme="dark"] .bg-red-50 {
+  background-color: rgba(153, 27, 27, 0.28) !important;
+}
+
+html[data-theme="dark"] .text-slate-900,
+html[data-theme="dark"] .text-slate-800 {
+  color: #f1f5f9 !important;
+}
+
+html[data-theme="dark"] .text-slate-700 {
+  color: #cbd5e1 !important;
+}
+
+html[data-theme="dark"] .text-slate-600 {
+  color: #94a3b8 !important;
+}
+
+html[data-theme="dark"] .text-slate-500,
+html[data-theme="dark"] .text-slate-400 {
+  color: #94a3b8 !important;
+}
+
+html[data-theme="dark"] .text-blue-950,
+html[data-theme="dark"] .text-blue-900,
+html[data-theme="dark"] .text-blue-800 {
+  color: #93c5fd !important;
+}
+
+html[data-theme="dark"] .text-emerald-950,
+html[data-theme="dark"] .text-emerald-900,
+html[data-theme="dark"] .text-emerald-800,
+html[data-theme="dark"] .text-emerald-700 {
+  color: #6ee7b7 !important;
+}
+
+html[data-theme="dark"] .text-amber-950,
+html[data-theme="dark"] .text-amber-900,
+html[data-theme="dark"] .text-amber-700 {
+  color: #fcd34d !important;
+}
+
+html[data-theme="dark"] .text-red-950,
+html[data-theme="dark"] .text-red-900,
+html[data-theme="dark"] .text-red-800,
+html[data-theme="dark"] .text-red-700,
+html[data-theme="dark"] .text-red-600 {
+  color: #fca5a5 !important;
+}
+
+html[data-theme="dark"] .border-slate-200,
+html[data-theme="dark"] .border-slate-300,
+html[data-theme="dark"] .border-slate-100 {
+  border-color: #243045 !important;
+}
+
+html[data-theme="dark"] .divide-slate-100 > :not(:first-child),
+html[data-theme="dark"] .divide-slate-200 > :not(:first-child) {
+  border-color: #1f2937 !important;
+}
+
+html[data-theme="dark"] .border-blue-200,
+html[data-theme="dark"] .border-blue-300 {
+  border-color: #1d4ed8 !important;
+}
+
+html[data-theme="dark"] .border-emerald-200,
+html[data-theme="dark"] .border-emerald-300 {
+  border-color: #047857 !important;
+}
+
+html[data-theme="dark"] .border-red-200,
+html[data-theme="dark"] .border-red-300 {
+  border-color: #991b1b !important;
+}
+
+html[data-theme="dark"] .bg-blue-900,
+html[data-theme="dark"] .bg-blue-950 {
+  background-color: #2563eb !important;
+  border-color: #3b82f6 !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="dark"] .bg-blue-900:hover,
+html[data-theme="dark"] .hover\:bg-blue-800:hover {
+  background-color: #1d4ed8 !important;
+}
+
+html[data-theme="dark"] .hover\:bg-slate-50:hover,
+html[data-theme="dark"] .hover\:bg-slate-50\/90:hover,
+html[data-theme="dark"] .hover\:bg-slate-50\/80:hover,
+html[data-theme="dark"] .hover\:bg-slate-100:hover {
+  background-color: #1e293b !important;
+}
+
+html[data-theme="dark"] input,
+html[data-theme="dark"] select,
+html[data-theme="dark"] textarea {
+  background-color: #0f172a !important;
+  color: #f8fafc !important;
+  border-color: #334155 !important;
+}
+
+html[data-theme="dark"] pre {
+  background-color: #0b1120 !important;
+  color: #e2e8f0 !important;
+}
+
+/* ============================================================================
+   FANTASY DISPLAY THEME (Arcane Twilight Indigo & Royal Gold)
+   ============================================================================ */
+html[data-theme="fantasy"] {
+  color-scheme: dark;
+  background-color: #110923;
+  color: #f7efff;
+}
+
+html[data-theme="fantasy"] body {
+  background-color: #110923 !important;
+  background-image:
+    radial-gradient(circle at 12% 10%, rgba(168, 85, 247, 0.24), transparent 36%),
+    radial-gradient(circle at 86% 18%, rgba(245, 158, 11, 0.16), transparent 32%),
+    radial-gradient(circle at 52% 92%, rgba(99, 102, 241, 0.2), transparent 44%);
+  background-attachment: fixed;
+  color: #f7efff !important;
+}
+
+html[data-theme="fantasy"] h1,
+html[data-theme="fantasy"] h2,
+html[data-theme="fantasy"] h3,
+html[data-theme="fantasy"] .font-display {
+  font-family: "Cinzel", "Plus Jakarta Sans", Georgia, serif;
+  letter-spacing: 0.015em;
+}
+
+html[data-theme="fantasy"] .bg-slate-50,
+html[data-theme="fantasy"] .bg-slate-50\/90,
+html[data-theme="fantasy"] .bg-slate-50\/80 {
+  background-color: rgba(20, 11, 42, 0.88) !important;
+}
+
+html[data-theme="fantasy"] .bg-white {
+  background-color: rgba(29, 18, 56, 0.94) !important;
+  box-shadow: 0 4px 24px -8px rgba(10, 4, 24, 0.7);
+}
+
+html[data-theme="fantasy"] .bg-slate-100 {
+  background-color: #291a50 !important;
+}
+
+html[data-theme="fantasy"] .bg-blue-50,
+html[data-theme="fantasy"] .bg-blue-50\/40 {
+  background-color: rgba(217, 119, 6, 0.16) !important;
+}
+
+html[data-theme="fantasy"] .bg-emerald-50 {
+  background-color: rgba(16, 185, 129, 0.16) !important;
+}
+
+html[data-theme="fantasy"] .bg-amber-50 {
+  background-color: rgba(245, 158, 11, 0.18) !important;
+}
+
+html[data-theme="fantasy"] .bg-red-50 {
+  background-color: rgba(225, 29, 72, 0.2) !important;
+}
+
+html[data-theme="fantasy"] .text-slate-900,
+html[data-theme="fantasy"] .text-slate-800 {
+  color: #fdf4ff !important;
+}
+
+html[data-theme="fantasy"] .text-slate-700 {
+  color: #e9d5ff !important;
+}
+
+html[data-theme="fantasy"] .text-slate-600,
+html[data-theme="fantasy"] .text-slate-500,
+html[data-theme="fantasy"] .text-slate-400 {
+  color: #c4b5fd !important;
+}
+
+html[data-theme="fantasy"] .text-blue-950,
+html[data-theme="fantasy"] .text-blue-900,
+html[data-theme="fantasy"] .text-blue-800 {
+  color: #fcd34d !important;
+}
+
+html[data-theme="fantasy"] .text-emerald-950,
+html[data-theme="fantasy"] .text-emerald-900,
+html[data-theme="fantasy"] .text-emerald-800,
+html[data-theme="fantasy"] .text-emerald-700 {
+  color: #6ee7b7 !important;
+}
+
+html[data-theme="fantasy"] .text-amber-950,
+html[data-theme="fantasy"] .text-amber-900,
+html[data-theme="fantasy"] .text-amber-700 {
+  color: #fde68a !important;
+}
+
+html[data-theme="fantasy"] .text-red-950,
+html[data-theme="fantasy"] .text-red-900,
+html[data-theme="fantasy"] .text-red-800,
+html[data-theme="fantasy"] .text-red-700,
+html[data-theme="fantasy"] .text-red-600 {
+  color: #fda4af !important;
+}
+
+html[data-theme="fantasy"] .border-slate-200,
+html[data-theme="fantasy"] .border-slate-300,
+html[data-theme="fantasy"] .border-slate-100 {
+  border-color: rgba(192, 132, 252, 0.28) !important;
+}
+
+html[data-theme="fantasy"] .divide-slate-100 > :not(:first-child),
+html[data-theme="fantasy"] .divide-slate-200 > :not(:first-child) {
+  border-color: rgba(192, 132, 252, 0.18) !important;
+}
+
+html[data-theme="fantasy"] .border-blue-200,
+html[data-theme="fantasy"] .border-blue-300 {
+  border-color: rgba(251, 191, 36, 0.5) !important;
+}
+
+html[data-theme="fantasy"] .border-emerald-200,
+html[data-theme="fantasy"] .border-emerald-300 {
+  border-color: rgba(52, 211, 153, 0.45) !important;
+}
+
+html[data-theme="fantasy"] .border-red-200,
+html[data-theme="fantasy"] .border-red-300 {
+  border-color: rgba(251, 113, 133, 0.5) !important;
+}
+
+html[data-theme="fantasy"] .bg-blue-900,
+html[data-theme="fantasy"] .bg-blue-950 {
+  background: linear-gradient(135deg, #b45309 0%, #d97706 100%) !important;
+  border-color: #fbbf24 !important;
+  color: #110923 !important;
+  font-weight: 600;
+}
+
+html[data-theme="fantasy"] .bg-blue-900:hover,
+html[data-theme="fantasy"] .hover\:bg-blue-800:hover {
+  background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%) !important;
+}
+
+html[data-theme="fantasy"] .bg-slate-900 {
+  background-color: #2e1065 !important;
+  border-color: #fbbf24 !important;
+  color: #fef3c7 !important;
+}
+
+html[data-theme="fantasy"] .hover\:bg-slate-50:hover,
+html[data-theme="fantasy"] .hover\:bg-slate-50\/90:hover,
+html[data-theme="fantasy"] .hover\:bg-slate-50\/80:hover,
+html[data-theme="fantasy"] .hover\:bg-slate-100:hover {
+  background-color: rgba(88, 28, 135, 0.42) !important;
+}
+
+html[data-theme="fantasy"] input,
+html[data-theme="fantasy"] select,
+html[data-theme="fantasy"] textarea {
+  background-color: #160c2e !important;
+  color: #fdf4ff !important;
+  border-color: rgba(192, 132, 252, 0.42) !important;
+}
+
+html[data-theme="fantasy"] pre {
+  background-color: #140b29 !important;
+  color: #f3e8ff !important;
+}
+
+.fc-bookmarklet-btn {
+  background: linear-gradient(135deg, #d97706 0%, #ea580c 100%) !important;
+  color: #ffffff !important;
+  border: 2px dashed #fde68a !important;
+}
+
+.fc-bookmarklet-btn:hover {
+  background: linear-gradient(135deg, #b45309 0%, #c2410c 100%) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
